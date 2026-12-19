@@ -18,7 +18,7 @@ A checkout captures the plan, duration and price. Only a successful payment can 
 
 ## Channel access
 
-The default walkthrough simulates access. A separate live mode can approve a matching Telegram join request and remove a bot-managed trial member after expiration. A private test channel is needed to demonstrate gated content. A public channel can always be joined independently.
+The hosted demo uses a dedicated private test channel. After a simulated purchase, a member can request access using a ten-minute invitation. The bot checks the Telegram account, the invitation and the subscription before approving the request. Memberships granted by the bot end when the subscription expires. The owner can switch to an in-chat simulation.
 
 ## Scope of the demo
 

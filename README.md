@@ -17,7 +17,7 @@ A Persian-language demo for communities that sell time-limited access. Members c
 3. Choose simulated success. Review the receipt and remaining days in the membership panel.
 4. Renew before expiration to see unused time carry over. Try a failed payment to verify the expiration date stays unchanged.
 
-No real payment is collected. Do not send a bank receipt or personal information.
+No real payment is collected. Do not send a bank receipt or personal information. Joining the private test channel is optional and creates a real Telegram membership. Use the invitation from your subscription panel with the same Telegram account.
 
 ## Explore the admin trial
 
