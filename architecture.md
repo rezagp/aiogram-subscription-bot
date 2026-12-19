@@ -22,4 +22,4 @@ The default walkthrough simulates access. A separate live mode can approve a mat
 
 ## Scope of the demo
 
-The academy, receipts and sales are fictional. Broadcasts are limited to previews. The bot uses the Telegram account ID to keep the visitor's workspace separate. Each administrator sees only their own trial. Please use sample text in tickets.
+The academy, receipts and sales are fictional. Broadcasts are limited to previews. The bot uses the Telegram account ID to keep the visitor's workspace separate. Trial administrators see their own sample records and any individual demo requests the owner explicitly assigns to them. Public visitor tickets and sample transfer receipts go to the owner. A reply or decision updates the original request and triggers a Telegram notification. Please use sample text in tickets.
