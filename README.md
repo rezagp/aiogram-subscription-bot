@@ -1,0 +1,39 @@
+<img src="images/nova.png" width="82" alt="Nova Academy open book and star">
+
+# Nova Academy · Telegram subscription bot
+
+A Persian-language demo for communities that sell time-limited access. Members can compare plans, try checkout and renew inside Telegram. Prospective clients can review the same journey from an isolated administrator account.
+
+**[Open the live Telegram demo](https://t.me/RezaGp_NovaAcademy_Bot)**
+
+![Rendered preview of the Persian plan picker, discounted checkout and admin dashboard](images/menus.png)
+
+*Interface preview rendered from the bot's menus and sample records. Telegram clients may display buttons differently.*
+
+## Try a purchase
+
+1. Open the bot and press Start. The interface uses Persian, Jalali dates and prices in tomans.
+2. Select a plan. Apply `NOVA10` for a 10% discount.
+3. Choose simulated success. Review the receipt and remaining days in the membership panel.
+4. Renew before expiration to see unused time carry over. Try a failed payment to verify the expiration date stays unchanged.
+
+No real payment is collected. Do not send a bank receipt or personal information.
+
+## Explore the admin trial
+
+The portfolio owner can provide a single-use invitation. Each reviewer receives a separate sandbox. The demo starts with 150 fictional customers, four plans, 250 orders and 15 support tickets.
+
+| Scenario | What to try |
+| --- | --- |
+| Manual payment | Submit a sample receipt as a member, switch to admin, then approve or reject it. |
+| Membership | Search for a member, grant extra days, change a plan or cancel access. |
+| Customer support | Open a ticket, reply as the administrator and close the conversation. |
+| Campaigns | Create a coupon with a usage cap. Preview a message for active or expired members. |
+| Renewals | Advance the demo clock without extending the real invitation lifetime. |
+| Reports | Review weekly sales and reset the sandbox to its starting state. |
+
+[View the sample sales chart](images/sales.png) · [Read the architecture notes](architecture.md)
+
+## Technology
+
+Python, aiogram, PostgreSQL, SQLAlchemy, Redis, APScheduler and Docker Compose. This public showcase contains documentation and demo artwork. The implementation is maintained in a private repository.
