@@ -13,6 +13,7 @@ A Persian-language demo for communities that sell time-limited access. Members c
 ## Try a purchase
 
 1. Open the bot and press Start. Tap the first button on the reply keyboard to browse plans. The interface uses Persian, Jalali dates and prices in tomans.
+   The keyboard stays available across sections. Nested menus include a single Back button that returns to the previous screen, preserving list pages and filters.
 2. Select a plan. Apply `NOVA10` for 10% off or try `VIP` for 25% off on an unpaid invoice.
 3. Choose simulated success. Review the receipt and remaining days in the membership panel.
 4. Renew before expiration to see unused time carry over. Try a failed payment to verify the expiration date stays unchanged.
