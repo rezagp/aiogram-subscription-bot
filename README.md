@@ -12,7 +12,7 @@ A Persian-language demo for communities that sell time-limited access. Members c
 
 ## Try a purchase
 
-1. Open the bot and press Start. The interface uses Persian, Jalali dates and prices in tomans.
+1. Open the bot and press Start. Tap the first button on the reply keyboard to browse plans. The interface uses Persian, Jalali dates and prices in tomans.
 2. Select a plan. Apply `NOVA10` for 10% off or try `VIP` for 25% off on an unpaid invoice.
 3. Choose simulated success. Review the receipt and remaining days in the membership panel.
 4. Renew before expiration to see unused time carry over. Try a failed payment to verify the expiration date stays unchanged.
@@ -21,7 +21,7 @@ No real payment is collected. Do not send a bank receipt or personal information
 
 ## Explore the admin trial
 
-The portfolio owner can provide a single-use invitation. Each reviewer receives a separate sandbox. The owner can also assign their own sample requests to one active reviewer for a two-account demonstration. The demo starts with 150 fictional customers, four plans, 250 orders and 15 support tickets.
+The portfolio owner can provide a single-use invitation. After the welcome message, a short guide includes a shortcut to the admin panel. You can reopen it from the reply keyboard. Each reviewer receives a separate sandbox. The owner can also assign their own sample requests to one active reviewer for a two-account demonstration. The demo starts with 150 fictional customers, four plans, 250 orders and 15 support tickets.
 
 | Scenario | What to try |
 | --- | --- |
